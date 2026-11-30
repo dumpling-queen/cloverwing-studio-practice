@@ -1,0 +1,196 @@
+{
+  "name": "Cloverwing Studio",
+  "tagline": "Curators of beautiful whimsy",
+  "year": 2026,
+  "location": "Made on the Sunshine Coast, Australia",
+  "email": "cloverwing_studio@outlook.com",
+  "nav": [
+    {
+      "slug": "home",
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "slug": "books",
+      "label": "Books & Learning",
+      "href": "/books-learning/"
+    },
+    {
+      "slug": "art",
+      "label": "Art",
+      "href": "/art/"
+    },
+    {
+      "slug": "photography",
+      "label": "Photography",
+      "href": "/photography/"
+    },
+    {
+      "slug": "finds",
+      "label": "Cute Finds",
+      "href": "/cute-finds/"
+    },
+    {
+      "slug": "about",
+      "label": "About",
+      "href": "/about/"
+    }
+  ],
+  "collections": [
+    {
+      "slug": "books",
+      "art": "books",
+      "href": "/books-learning/",
+      "title": "Books & Learning",
+      "cta": "Browse Books",
+      "text": "Imaginative stories and playful learning resources for curious little minds.",
+      "image": "img/collections/books.webp",
+      "alt": "A stack of three cloth-bound picture books in cream and sage on pale linen, with eucalyptus and daisies"
+    },
+    {
+      "slug": "art",
+      "art": "art",
+      "href": "/art/",
+      "title": "Art",
+      "cta": "Explore Art",
+      "text": "Original artwork inspired by the beauty and wonder of everyday life.",
+      "image": "img/collections/art.webp",
+      "alt": "An open watercolour palette and a painting of pink cosmos flowers on handmade paper"
+    },
+    {
+      "slug": "photography",
+      "art": "photo",
+      "href": "/photography/",
+      "title": "Photography",
+      "cta": "View Photography",
+      "text": "Capturing the extraordinary in the ordinary.",
+      "image": "img/collections/photography.webp",
+      "alt": "Three photographic prints of meadow grasses, a misty coast and blossom, resting on pale linen"
+    },
+    {
+      "slug": "finds",
+      "art": "finds",
+      "href": "/cute-finds/",
+      "title": "Cute Finds",
+      "cta": "Discover Finds",
+      "text": "Delightful little discoveries that make everyday life a little lovelier.",
+      "image": "img/collections/finds.webp",
+      "alt": "A scalloped cream trinket dish, botanical washi tape and a small brass bell on pale linen"
+    }
+  ],
+  "social": {
+    "Instagram": "https://www.instagram.com/cloverwing_studio/",
+    "Pinterest": "https://au.pinterest.com/cloverwing_studio/"
+  },
+  "pages": {
+    "books-learning": {
+      "title": "Books & Learning",
+      "intro": "Picture books and educational resources for curious, kind and creative young minds.",
+      "meta": "Picture books and playful learning resources from Cloverwing Studio.",
+      "shelves": [
+        {
+          "label": "Children's Books",
+          "type": "childrens-book",
+          "empty": "Our first picture books are on their way."
+        },
+        {
+          "label": "Educational Workbooks",
+          "type": "workbook",
+          "empty": "Coming Soon"
+        }
+      ],
+      "shelf_image": "img/heroes/bookshelf.webp",
+      "shelf_alt": "Two bare reclaimed oak shelves on a cream plaster wall, with a trailing plant at one end and a jug of daisies at the other",
+      "shelf_tops": [
+        39.2,
+        72.6
+      ],
+      "shelf_ratio": "2000 / 1229"
+    },
+    "art": {
+      "title": "Art",
+      "intro": "Original watercolour artwork inspired by nature, story and everyday magic.",
+      "meta": "Original watercolour artwork from Cloverwing Studio.",
+      "cta": "Explore the Collection",
+      "gallery_heading": "The Gallery",
+      "empty_title": "Coming Soon",
+      "empty_note": "Original pieces are being prepared for the collection. Do come back soon.",
+      "hero_image": "img/heroes/art.webp",
+      "hero_alt": "A watercolour of pink cosmos flowers beside a ceramic palette and two brushes"
+    },
+    "photography": {
+      "title": "Photography",
+      "intro": "Artistic prints, timeless moments and a little everyday magic.",
+      "meta": "Fine art and decorative photographic prints from Cloverwing Studio.",
+      "cta": "Explore the Collection",
+      "gallery_heading": "The Gallery",
+      "empty_title": "Coming Soon",
+      "empty_note": "Prints are being prepared for the collection. Do come back soon.",
+      "hero_image": "img/heroes/photography.webp",
+      "hero_alt": "Four photographic prints of meadow grasses, a misty shoreline, blossom and an agapanthus"
+    },
+    "cute-finds": {
+      "title": "Cute Finds",
+      "intro": "Delightfully unnecessary little treasures that make everyday life a little lovelier.",
+      "meta": "Delightful little discoveries curated by Cloverwing Studio.",
+      "cta": "Explore the Collection",
+      "gallery_heading": "Our Favourite Finds",
+      "empty_title": "Coming Soon",
+      "empty_note": "A little collection of delightful discoveries is taking shape. Come back soon to discover our favourite finds.",
+      "disclosure": "Some links in this collection are affiliate links. If you buy through one, Cloverwing Studio may earn a small commission at no extra cost to you. Affiliate links are always marked.",
+      "hero_image": "img/heroes/cute-finds.webp",
+      "hero_alt": "A speckled cream mug and a sleeping fox ornament on a stack of cloth-bound books, beside a jar of daisies"
+    },
+    "search": {
+      "title": "Search",
+      "intro": "Find a book, a print, a page or a little treasure.",
+      "meta": "Search the Cloverwing Studio collections.",
+      "placeholder": "What are you looking for?",
+      "empty": "Type something above to search our collections and pages.",
+      "none_title": "Nothing found just yet.",
+      "none_note": "We couldn't find anything matching that. Try a different word, or browse the collections from the menu above."
+    },
+    "about": {
+      "title": "About Us",
+      "intro": "A little corner of the world dedicated to creativity, curiosity and the joy of beautiful things.",
+      "meta": "Cloverwing Studio is a creative lifestyle brand celebrating imagination, curiosity and beautiful little things.",
+      "paragraphs": [
+        "Cloverwing Studio is a little corner of the world dedicated to creativity, curiosity and the joy of beautiful things.",
+        "From imaginative children's stories and playful learning resources to original art, photography and delightful discoveries, we celebrate the little things that make everyday life a little more extraordinary.",
+        "We believe beauty doesn't always serve a practical purpose, curiosity is worth nurturing at every age, and a little whimsy belongs in everyone's life."
+      ],
+      "emphasis_index": 2,
+      "closing": "We're so glad you're here.",
+      "contact_heading": "Say Hello",
+      "contact_intro": "A question, a kind word or an idea — we'd love to hear from you.",
+      "fields": {
+        "name": "Name",
+        "email": "Email address",
+        "subject": "Subject",
+        "message": "Message"
+      },
+      "submit": "Send Message",
+      "success": "Thank you — your message is on its way. We'll be in touch soon.",
+      "error": "Sorry, your message could not be sent just now. Please email us directly at cloverwing_studio@outlook.com.",
+      "sending": "Sending…",
+      "not_connected": "The contact form is not connected yet. In the meantime please email cloverwing_studio@outlook.com directly.",
+      "hero_image": "img/heroes/about.webp",
+      "hero_alt": "An open book of watercolour landscapes, a floral painting, a brush and a photograph of a meadow"
+    }
+  },
+  "price_note": "Price at time of sharing. Please check the retailer for current pricing and availability.",
+  "url": "https://www.cloverwingstudio.net",
+  "contact": {
+    "email": "cloverwing_studio@outlook.com",
+    "web3forms_key": "62c9f2a1-44b2-4303-884b-e9d23777b21e",
+    "endpoint": "https://api.web3forms.com/submit",
+    "subject_prefix": "Cloverwing Studio enquiry"
+  },
+  "business": {
+    "trading_name": null,
+    "legal_entity": null,
+    "abn": null,
+    "postal_address": null,
+    "state": null
+  }
+}

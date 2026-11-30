@@ -1,0 +1,6 @@
+# The site is built by GitHub Actions on every push, so the built copy is
+# never committed. Everything needed to rebuild it lives in this repository.
+dist/
+__pycache__/
+*.pyc
+.DS_Store

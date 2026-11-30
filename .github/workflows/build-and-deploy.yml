@@ -1,0 +1,65 @@
+name: Build and publish the Cloverwing site
+
+# Runs whenever anything is pushed to the main branch, so editing a product in
+# content/products.json — by hand now, or through a management dashboard later —
+# rebuilds and republishes the site on its own. Nobody runs a build by hand.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:        # also runnable from the Actions tab with one click
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # build.py uses only Python's standard library, so there is nothing
+      # to install and nothing that can rot over time.
+      - name: Build the site
+        # ---------------------------------------------------------------
+        #  CHANGE THIS ONE LINE ON LAUNCH DAY
+        #
+        #  --staging builds the real site but asks search engines to stay
+        #  away, so the temporary test address never competes with
+        #  cloverwingstudio.net in Google.
+        #
+        #  When the site goes live on the real domain, delete " --staging"
+        #  so the line reads:   python3 build.py
+        # ---------------------------------------------------------------
+        run: python3 build.py --staging
+
+      - name: Fail if anything preview-only slipped through
+        run: |
+          ! grep -rq "work in progress" dist/ || { echo "preview banner in build"; exit 1; }
+          ! grep -rq "CONFIRM:" dist/        || { echo "legal review notes in build"; exit 1; }
+          test ! -d dist/p/sample-find       || { echo "sample product in build"; exit 1; }
+          echo "Clean: no preview banner, no review notes, no sample product."
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

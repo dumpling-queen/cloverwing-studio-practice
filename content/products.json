@@ -1,0 +1,141 @@
+{
+  "_note": "One record per product. Collection pages, product pages and the search index are all generated from this file — nothing is hardcoded into a page. status: published | coming-soon | hidden. buy_url stays null until a real, verified retailer link is supplied. preview_only: true means the record appears ONLY in a --preview build and can never reach the live site; it exists to demonstrate the product template.",
+  "products": [
+    {
+      "id": "bk-0001",
+      "name": "My Feelings",
+      "slug": "my-feelings",
+      "collection": "books-learning",
+      "type": "childrens-book",
+      "image": "img/books/my-feelings.webp",
+      "thumb": "img/books/my-feelings-sm.webp",
+      "images": [],
+      "alt": "Front cover of My Feelings: a girl and her puppy sitting under a blossom tree at sunset.",
+      "tagline": "Where every heart I love lights a little light in mine.",
+      "short_description": "",
+      "full_description": "",
+      "price": null,
+      "currency": "AUD",
+      "buy_url": null,
+      "button_label": "Buy on Amazon",
+      "is_affiliate": false,
+      "retailer": null,
+      "status": "published",
+      "featured": true,
+      "order": 1,
+      "category": null,
+      "badge": null,
+      "features": [],
+      "preview_only": false,
+      "retailers": [
+        {
+          "id": "amazon-au",
+          "label": "Buy on Amazon Australia",
+          "url": "https://www.amazon.com.au/dp/1923943006",
+          "region": "AU",
+          "retailer": "Amazon Australia",
+          "is_affiliate": false,
+          "status": "published",
+          "order": 1
+        },
+        {
+          "id": "amazon-us",
+          "label": "Buy on Amazon USA",
+          "url": "https://www.amazon.com/dp/1923943006",
+          "region": "US",
+          "retailer": "Amazon USA",
+          "is_affiliate": false,
+          "status": "published",
+          "order": 2
+        }
+      ],
+      "isbn": "1923943006",
+      "product_info": "32-page paperback"
+    },
+    {
+      "id": "bk-0002",
+      "name": "Miko Swallows a Tooth Fairy",
+      "slug": "miko-swallows-a-tooth-fairy",
+      "collection": "books-learning",
+      "type": "childrens-book",
+      "image": "img/books/miko-swallows-a-tooth-fairy.webp",
+      "thumb": "img/books/miko-swallows-a-tooth-fairy-sm.webp",
+      "images": [],
+      "alt": "Front cover of Miko Swallows a Tooth Fairy: a startled tooth fairy above a sleeping girl.",
+      "tagline": "",
+      "short_description": "",
+      "full_description": "Miko's wobbly tooth fell out in the night... and she SWALLOWED it!\n\nSo Luna, a brand-new tooth fairy on her third night ever, has to pop in and find it. Down she goes — GULP! — straight into Miko's tummy soup.\n\nCan the Emergency Rescue Squad get her out? It's going to take a feather, two umbrellas and the biggest, bogiest sneeze in the world.\n\nA gloriously snotty tooth fairy adventure for anyone with a wobbly tooth.",
+      "price": null,
+      "currency": "AUD",
+      "buy_url": null,
+      "button_label": "Buy on Amazon",
+      "is_affiliate": false,
+      "retailer": null,
+      "status": "published",
+      "featured": true,
+      "order": 2,
+      "category": null,
+      "badge": null,
+      "features": [],
+      "preview_only": false,
+      "retailers": [
+        {
+          "id": "amazon-au",
+          "label": "Buy on Amazon Australia",
+          "url": "https://www.amazon.com.au/dp/1923943014",
+          "region": "AU",
+          "retailer": "Amazon Australia",
+          "is_affiliate": false,
+          "status": "published",
+          "order": 1
+        },
+        {
+          "id": "amazon-us",
+          "label": "Buy on Amazon USA",
+          "url": "https://www.amazon.com/dp/1923943014",
+          "region": "US",
+          "retailer": "Amazon USA",
+          "is_affiliate": false,
+          "status": "published",
+          "order": 2
+        }
+      ],
+      "isbn": "1923943014",
+      "product_info": "32-page paperback"
+    },
+    {
+      "id": "sample-0001",
+      "name": "Sample Find",
+      "slug": "sample-find",
+      "collection": "cute-finds",
+      "type": "cute-find",
+      "category": "Home & Decor",
+      "badge": "Our Cute Find",
+      "image": "img/samples/sample-find.webp",
+      "thumb": "img/samples/sample-find.webp",
+      "images": [
+        "img/samples/sample-find-2.webp",
+        "img/samples/sample-find-3.webp"
+      ],
+      "alt": "Placeholder image standing in for a product photograph.",
+      "tagline": "",
+      "short_description": "This entry exists only to show how a product page looks once a real find is added. It is not a recommendation and never appears on the live site.",
+      "full_description": "",
+      "features": [
+        "Shows an optional price",
+        "Shows extra image thumbnails",
+        "Shows a purchase button"
+      ],
+      "price": "24.95",
+      "currency": "AUD",
+      "buy_url": "#",
+      "button_label": "Discover This Find",
+      "is_affiliate": true,
+      "retailer": null,
+      "status": "published",
+      "featured": false,
+      "order": 99,
+      "preview_only": true
+    }
+  ]
+}
