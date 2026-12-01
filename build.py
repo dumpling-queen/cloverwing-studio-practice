@@ -471,10 +471,25 @@ def build_books():
         pos = ""
         if photo and n < len(tops):
             top = 0 if n == 0 else tops[n - 1]
-            pos = f' style="top:{top}%;height:{tops[n] - top}%"'
+            band_h = tops[n] - top
+            style = f"top:{top}%;height:{band_h}%"
+            # The name plaque is fixed to the front face of the plank BELOW the
+            # books, like a museum label, so it reads as part of the furniture
+            # rather than a sticker floating over the photograph. Its position is
+            # worked out from the measured face, then expressed relative to this
+            # shelf's own band so one rule serves both shelves.
+            faces = cfg.get("plank_faces") or []
+            if n < len(faces):
+                f_top, f_bot = faces[n]
+                f_h = f_bot - f_top
+                plaque_h = f_h * 0.56                      # leaves timber showing above and below
+                plaque_top = f_top + (f_h - plaque_h) / 2  # centred on the face
+                style += (f";--face-top:{(plaque_top - top) / band_h * 100:.2f}%"
+                          f";--face-h:{plaque_h / band_h * 100:.2f}%")
+            pos = f' style="{style}"'
         shelves += f"""
       <div class="shelf"{pos}>
-        <p class="shelf__label">{esc(shelf['label'])}</p>
+        <p class="shelf__label"><span>{esc(shelf['label'])}</span></p>
         <div class="shelf__items">{contents}
         </div>
         <div class="shelf__plank" aria-hidden="true"></div>
@@ -678,6 +693,16 @@ def build_product_pages():
         # carry it or leave it out; nothing is assumed about a product's format.
         if p.get("product_info"):
             bits.append(f'<p class="product__spec">{esc(p["product_info"])}</p>')
+        # Buying comes first: the buttons and their pricing note sit directly under
+        # the product facts, so a reader who already knows the book never has to
+        # scroll past the description to reach them.
+        bits.append(act)
+        bits.append(price_note)
+        if p.get("is_affiliate"):
+            bits.append(f'<p class="disclosure disclosure--inline">'
+                        f'<span class="disclosure__label">Affiliate link</span> '
+                        f'Cloverwing Studio may earn a small commission at no extra cost to you. '
+                        f'<a href="{link("/affiliate-disclosure/")}">Read more</a>.</p>')
         for field in ("short_description", "full_description"):
             if p.get(field):
                 # Descriptions are Markdown in the catalogue, so a blurb keeps its
@@ -687,13 +712,6 @@ def build_product_pages():
         if p.get("features"):
             lis = "".join(f'<li>{ICON_TICK}<span>{esc(f)}</span></li>' for f in p["features"])
             bits.append(f'<ul class="features">{lis}</ul>')
-        bits.append(act)
-        bits.append(price_note)
-        if p.get("is_affiliate"):
-            bits.append(f'<p class="disclosure disclosure--inline">'
-                        f'<span class="disclosure__label">Affiliate link</span> '
-                        f'Cloverwing Studio may earn a small commission at no extra cost to you. '
-                        f'<a href="{link("/affiliate-disclosure/")}">Read more</a>.</p>')
 
         sample = ('<p class="sample-flag">Sample entry &mdash; this shows how a product page looks. '
                   'It is not a recommendation and never appears on the live site.</p>'

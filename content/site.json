@@ -96,7 +96,7 @@
         {
           "label": "Educational Workbooks",
           "type": "workbook",
-          "empty": "Coming Soon"
+          "empty": "Coming soon"
         }
       ],
       "shelf_image": "img/heroes/bookshelf.webp",
@@ -105,7 +105,17 @@
         39.2,
         72.6
       ],
-      "shelf_ratio": "2000 / 1229"
+      "shelf_ratio": "2000 / 1229",
+      "plank_faces": [
+        [
+          40.0,
+          46.8
+        ],
+        [
+          72.6,
+          80.3
+        ]
+      ]
     },
     "art": {
       "title": "Art",

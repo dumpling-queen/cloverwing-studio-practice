@@ -1417,24 +1417,95 @@ p:last-child { margin-bottom: 0; }
 }
 .shelving--photo .shelf + .shelf { margin-top: 0; }
 .shelving--photo .shelf__plank { display: none; }
+/* A small plaque screwed to the front face of the plank. Positioned from the
+   measured timber (see plank_faces in site.json) and sized in container units,
+   so it stays in proportion with the photograph at any width. */
+.shelving--photo { container-type: inline-size; }
 .shelving--photo .shelf__label {
+  position: absolute;
+  left: 50%;
+  top: var(--face-top, 104%);
+  height: var(--face-h, 14%);
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: max-content;
+  max-width: 46%;
   margin: 0;
-  padding: .22em 1.1em;
-  font-size: clamp(.75rem, 1.3vw, 1.15rem);
-  background: color-mix(in srgb, var(--white) 88%, transparent);
-  backdrop-filter: blur(2px);
+  padding: 0 1.7cqw;
+  border-radius: 2px;
+  background: none;
+  backdrop-filter: none;
+  background-image:
+    linear-gradient(177deg,
+      #e7dcc2 0%, #dbcba8 36%, #c9b78f 64%, #b5a176 100%);
+  border: 1px solid rgba(110, 80, 38, .7);
+  /* A tight contact line plus a soft cast shadow: the plaque sits ON the wood
+     rather than hovering above it. */
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .75),
+    inset 0 -1px 0 rgba(120, 88, 44, .25),
+    0 1px 1px rgba(58, 36, 12, .55),
+    0 3px 7px -2px rgba(58, 36, 12, .4);
+}
+.shelving--photo .shelf__label span {
+  font-family: var(--serif);
+  font-size: clamp(.7rem, 1.22cqw, .95rem);
+  font-weight: 600;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  line-height: 1;
+  white-space: nowrap;
+  color: #3a2d18;
+  /* the faintest engraved edge, not a drop shadow */
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .55);
 }
 /* width:100% so the covers' percentage widths resolve against the photograph,
    not against a shrink-to-fit box. */
 .shelving--photo .shelf__items { width: 100%; gap: 3.5%; align-items: flex-end; }
 .shelving--photo .book { width: 19%; }
+/* A handwritten card standing on the shelf and leaning back against the wall.
+   The lean, the shadow falling down-and-right away from the window light, and
+   the dark contact line where the card meets the timber are what stop it
+   reading as a caption printed over the photograph. */
 .shelving--photo .shelf__empty {
+  position: relative;
   min-height: 0;
-  padding: .7rem 2.2rem;
-  background: color-mix(in srgb, var(--white) 90%, transparent);
-  backdrop-filter: blur(2px);
+  width: 21cqw;
+  min-width: 150px;
+  padding: 5cqw 2.6cqw;
+  border: none;
+  border-radius: 1px;
+  transform: rotate(-1.1deg);
+  transform-origin: bottom center;
+  background-image:
+    linear-gradient(176deg,
+      #fdf9f0 0%, #f7f1e3 52%, #ece1cb 100%);
+  backdrop-filter: none;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, .9),
+    0 1px 2px rgba(62, 42, 18, .55),
+    5px 7px 10px -4px rgba(62, 42, 18, .33),
+    10px 16px 26px -8px rgba(62, 42, 18, .3);
 }
-.shelving--photo .shelf__empty span { font-size: clamp(1rem, 2.1vw, 1.75rem); }
+/* the tight dark line where card meets shelf */
+.shelving--photo .shelf__empty::after {
+  content: "";
+  position: absolute;
+  left: 2%;
+  right: -3%;
+  bottom: -3px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgba(58, 38, 16, .55);
+  filter: blur(3px);
+}
+.shelving--photo .shelf__empty span {
+  font-size: clamp(1rem, 3cqw, 1.85rem);
+  color: var(--green);
+  text-align: center;
+}
 
 /* On a phone a wide shelf photograph would shrink the covers to nothing, so
    below this width the drawn shelves return and the covers stay readable. */
@@ -1448,14 +1519,39 @@ p:last-child { margin-bottom: 0; }
     box-shadow: inset 0 1px 0 rgba(255,255,255,.6);
   }
   .shelving__bg { display: none; }
+  /* The plaque keeps its brass finish here, but with the drawn plank back it
+     is ordered AFTER the books so it rests on the shelf rather than floating
+     above it. Text is sized off the viewport, not the container, so it never
+     shrinks below a comfortable reading size on a narrow screen. */
   .shelving--photo .shelf {
     position: static !important;
     height: auto !important;
-    display: block;
+    display: flex;
+    flex-direction: column;
   }
   .shelving--photo .shelf + .shelf { margin-top: clamp(1.75rem, 4vw, 3rem); }
-  .shelving--photo .shelf__label { margin: 0 auto 1.1rem; background: var(--cream); }
-  .shelving--photo .shelf__plank { display: block; }
+  .shelving--photo .shelf__items { order: 1; }
+  .shelving--photo .shelf__label {
+    order: 2;
+    position: static;
+    transform: none;
+    height: auto;
+    max-width: 90%;
+    margin: .7rem auto 0;
+    padding: .3em 1.15em;
+  }
+  .shelving--photo .shelf__label span {
+    font-size: clamp(.78rem, 3.1vw, 1rem);
+    white-space: normal;
+    text-align: center;
+  }
+  .shelving--photo .shelf__plank { order: 3; display: block; margin-top: .3rem; }
   .shelving--photo .book { width: clamp(104px, 30vw, 200px); }
-  .shelving--photo .shelf__empty { padding: 1.25rem 2.5rem; }
+  .shelving--photo .shelf__empty {
+    width: auto;
+    max-width: 82%;
+    padding: 1.5rem 1.75rem;
+    margin: 0 auto;
+  }
+  .shelving--photo .shelf__empty span { font-size: clamp(1.35rem, 6vw, 1.9rem); }
 }
