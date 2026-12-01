@@ -958,6 +958,29 @@ p:last-child { margin-bottom: 0; }
 
 .product__desc { color: var(--ink); margin-bottom: 1.1rem; }
 
+/* Book descriptions come from the catalogue as Markdown, so the page has to
+   style real paragraphs, bold, italics and bullet lists rather than one run of
+   text. Typography matches .product__desc so nothing about the approved look
+   changes — this only adds the pieces a longer blurb needs. */
+.product__prose { color: var(--ink); }
+.product__prose p { margin: 0 0 1.1rem; }
+.product__prose strong { font-weight: 700; color: var(--green); }
+.product__prose em { font-style: italic; }
+.product__prose .prose__list { margin: -.35rem 0 1.25rem; padding-left: 1.15em; }
+.product__prose .prose__list li { margin-bottom: .45em; }
+.product__prose .prose__list li::marker { color: var(--sage-deep); }
+.product__prose > *:last-child { margin-bottom: 1.4rem; }
+
+/* The longer descriptive title, under the book's name and never replacing it. */
+.product__subtitle {
+  margin: -.2rem 0 .9rem;
+  font-family: var(--serif);
+  font-size: 1.22rem;
+  line-height: 1.35;
+  font-style: italic;
+  color: var(--sage-deeper);
+}
+
 .features { list-style: none; margin: 0 0 1.75rem; padding: 0; }
 .features li {
   display: flex;

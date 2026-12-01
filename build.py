@@ -76,10 +76,12 @@ CONFIRMATIONS = []
 
 
 def inline_md(s):
-    """Bold and links only — everything else is escaped."""
+    """Bold, italics and links — everything else is escaped. Bold runs first so
+    its ** pairs are already consumed before single * is read as italics."""
     import re as _re
     s = esc(s)
     s = _re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
+    s = _re.sub(r"(?<![\w*])\*(?!\s)([^*]+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
     s = _re.sub(r"\[(.+?)\]\((.+?)\)", lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', s)
     return s
 
@@ -666,6 +668,9 @@ def build_product_pages():
         if p.get("badge"):
             bits.append(f'<p class="badge">{esc(p["badge"])} {ICON_HEART}</p>')
         bits.append(f'<h1 class="product__name">{esc(p["name"])}</h1>')
+        # Optional subtitle. The main title is never replaced — this sits under it.
+        if p.get("subtitle"):
+            bits.append(f'<p class="product__subtitle">{esc(p["subtitle"])}</p>')
         if p.get("tagline"):
             bits.append(f'<p class="product__tagline">{esc(p["tagline"])}</p>')
         bits.append(price_html)
@@ -675,10 +680,10 @@ def build_product_pages():
             bits.append(f'<p class="product__spec">{esc(p["product_info"])}</p>')
         for field in ("short_description", "full_description"):
             if p.get(field):
-                # Blank lines in the catalogue become real paragraphs, so a
-                # back-cover blurb reads as it does on the book.
-                for para in [x.strip() for x in p[field].split("\n\n") if x.strip()]:
-                    bits.append(f'<p class="product__desc">{esc(para)}</p>')
+                # Descriptions are Markdown in the catalogue, so a blurb keeps its
+                # paragraph breaks, **bold**, *italics* and - bullet lists exactly
+                # as written, and a dashboard can edit the same plain text later.
+                bits.append(f'<div class="product__prose">{render_md(p[field])}</div>')
         if p.get("features"):
             lis = "".join(f'<li>{ICON_TICK}<span>{esc(f)}</span></li>' for f in p["features"])
             bits.append(f'<ul class="features">{lis}</ul>')
