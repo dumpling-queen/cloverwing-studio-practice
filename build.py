@@ -464,8 +464,12 @@ def build_books():
             <span class="book__name">{esc(p['name'])}</span>
           </a>""" for p in items)
         else:
+            # Two elements on purpose: the outer one casts the shadow, the inner
+            # one is the sheet of paper. A drop-shadow filter follows the paper's
+            # clipped, slightly irregular edge, which a box-shadow cannot do, and
+            # the clip would otherwise cut the shadow off.
             contents = f"""
-          <div class="shelf__empty"><span>{esc(shelf['empty'])}</span></div>"""
+          <div class="shelf__empty"><span class="note"><span class="note__ink">{esc(shelf['empty'])}</span></span></div>"""
         # With a photograph behind, each shelf is positioned so its contents
         # rest on the real plank; without one, the drawn plank is used.
         pos = ""
@@ -482,7 +486,7 @@ def build_books():
             if n < len(faces):
                 f_top, f_bot = faces[n]
                 f_h = f_bot - f_top
-                plaque_h = f_h * 0.56                      # leaves timber showing above and below
+                plaque_h = f_h * 0.72                      # equal timber showing above and below
                 plaque_top = f_top + (f_h - plaque_h) / 2  # centred on the face
                 style += (f";--face-top:{(plaque_top - top) / band_h * 100:.2f}%"
                           f";--face-h:{plaque_h / band_h * 100:.2f}%")
