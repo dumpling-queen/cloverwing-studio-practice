@@ -318,6 +318,42 @@ def footer():
 </footer>"""
 
 
+# Each decorative wash can be replaced by a real painted texture. Drop a file
+# named after the slot into assets/img/washes/ and that wash uses the picture
+# instead of the CSS gradients; delete it and the gradients come back. Nothing
+# is rendered for a slot with no file, so there are never placeholders.
+WASH_SLOTS = {
+    "ribbon": (".ribbon.wash::before", "cover", "center"),
+    "closing": (".closing.wash::before", "cover", "center"),
+    "footer": (".site-footer::before", "cover", "center top"),
+    "title": (".page-title--wash::before", "100% 100%", "center"),
+}
+WASH_EXTS = (".webp", ".png", ".jpg", ".jpeg")
+
+
+def wash_overrides():
+    """CSS for whichever painted washes Josh has supplied. Empty until he does."""
+    rules = []
+    folder = ASSETS / "img" / "washes"
+    for slot, (sel, size, pos) in WASH_SLOTS.items():
+        found = next((folder / f"{slot}{e}" for e in WASH_EXTS
+                      if (folder / f"{slot}{e}").exists()), None)
+        if not found:
+            continue
+        url = link("/assets/img/washes/" + found.name)
+        rules.append(
+            f"{sel}{{background:url('{url}') no-repeat {pos}/{size};"
+            # a real painted texture brings its own edges, so the gradient
+            # filter and its blur must come off or they would smear it
+            f"filter:none;opacity:1;}}"
+        )
+        if slot == "ribbon":
+            rules.append(".wash::after{display:none;}")
+    if not rules:
+        return ""
+    return ("\n<style>/* painted washes supplied in assets/img/washes/ */\n"
+            + "\n".join(rules) + "\n</style>")
+
 def page(*, slug, active, title, description, body, path):
     # A belt-and-braces noindex on every preview and staging page: robots.txt
     # alone does not stop a page someone has linked to from being indexed.
@@ -358,7 +394,7 @@ def page(*, slug, active, title, description, body, path):
 {social}
 <link rel="icon" href="{link('/assets/img/favicon.png')}" type="image/png">
 <link rel="apple-touch-icon" href="{link('/assets/img/favicon.png')}">
-<link rel="stylesheet" href="{link('/assets/css/site.css')}">
+<link rel="stylesheet" href="{link('/assets/css/site.css')}">{wash_overrides()}
 </head>
 <body>
 <svg class="svg-defs" aria-hidden="true" focusable="false"><defs>
@@ -927,6 +963,17 @@ def build_about():
          title="About & Contact", description=cfg["meta"], body=body)
 
 
+# Search engines rewrite a description that is only a few words long, so each
+# legal page says what is actually on it.
+LEGAL_META = {
+    "privacy": ("How Cloverwing Studio handles the information you send through "
+                "the contact form, what is stored, and how to ask for it to be removed."),
+    "terms": ("The terms for using the Cloverwing Studio website, including links "
+              "to outside retailers, copyright in our books and artwork, and how to reach us."),
+    "affiliate-disclosure": ("Where Cloverwing Studio may earn a commission on a "
+                             "recommendation, how those links are marked, and what it means for you."),
+}
+
 def build_legal():
     for fname, slug, title in [("privacy.md", "privacy", "Privacy Policy"),
                                ("terms.md", "terms", "Terms of Use"),
@@ -955,7 +1002,8 @@ def build_legal():
 </section>
 """
         page(slug=slug, active="", path=f"{slug}/index.html", title=title,
-             description=f"{title} for {SITE['name']}.", body=body)
+             description=LEGAL_META.get(slug, f"{title} for {SITE['name']}."),
+             body=body)
 
 
 def build_404():
@@ -970,7 +1018,7 @@ def build_404():
 </section>
 """
     page(slug="404", active="", path="404.html", title="Page not found",
-         description="This page seems to have wandered off.", body=body)
+         description="That page could not be found. Browse the Cloverwing Studio collections of picture books, workbooks, art, photography and cute finds instead.", body=body)
 
 
 

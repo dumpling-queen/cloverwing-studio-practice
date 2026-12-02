@@ -146,3 +146,33 @@ the site can go stale.
 
 A product with no "retailers" list falls back to the older single "buy_url"
 and "button_label" pair, so nothing already in the catalogue breaks.
+
+=============================================================
+REPLACING THE SAGE WATERCOLOUR BACKGROUNDS
+=============================================================
+The soft sage washes behind the homepage band, the About closing panel, the
+About page title and the footer are drawn by the site itself. When your own
+hand-painted, scanned watercolours are ready, they drop straight in.
+
+Put a file in  assets/img/washes/  named after the wash you want to replace:
+
+    ribbon.png     the pale band across the homepage
+    closing.png    the panel at the foot of the About page
+    footer.png     the wash behind the footer
+    title.png      the brushstroke behind a page title
+
+.webp, .png, .jpg and .jpeg all work; .webp is smallest. A file with
+transparency around the edges of the painted shape works best, because the
+ivory page shows through it.
+
+That is the whole job. The build notices the file and uses your painting
+instead of the drawn wash, and switches off the filter that was making the
+drawn version look hand-painted — your own edges are the real thing and
+should not be smeared. Delete the file and the drawn wash comes back.
+
+Nothing is required: a wash with no file supplied keeps the current look, so
+you can replace them one at a time rather than all at once.
+
+Rough sizes to aim for: ribbon and closing about 1600x600, footer about
+1800x700, title about 700x200. They are stretched to fit, so a little larger
+is safer than a little smaller.
