@@ -33,14 +33,13 @@ jobs:
         # ---------------------------------------------------------------
         #  CHANGE THIS ONE LINE ON LAUNCH DAY
         #
-        #  --staging builds the real site but asks search engines to stay
-        #  away, so the temporary test address never competes with
-        #  cloverwingstudio.net in Google.
+        #  LIVE since 3 December 2026. " --staging" was removed on launch
+        #  day, so the build no longer asks search engines to stay away.
         #
-        #  When the site goes live on the real domain, delete " --staging"
-        #  so the line reads:   python3 build.py
+        #  To take the site back out of Google (rollback, or a long rebuild),
+        #  put it back so the line reads:  python3 build.py --staging
         # ---------------------------------------------------------------
-        run: python3 build.py --staging
+        run: python3 build.py
 
       - name: Fail if anything preview-only slipped through
         run: |
