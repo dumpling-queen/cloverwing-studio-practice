@@ -1318,6 +1318,16 @@ p:last-child { margin-bottom: 0; }
 
 .hero--legal { padding-bottom: 0; }
 
+/* Date stamp under a legal page's title. */
+.page-updated {
+  margin: .6rem 0 0;
+  font-family: var(--sans);
+  font-size: .9rem;
+  letter-spacing: .04em;
+  color: var(--muted);
+}
+
+
 /* --- About refinements ---------------------------------------------------- */
 
 /* The split-hero rule centres text; the About copy reads left, as in the mockup. */

@@ -14,7 +14,7 @@ The *Privacy Act 1988* (Cth) does not cover most small businesses. The Office of
 
 The exemption is not automatic for everyone under it. The OAIC lists businesses that the Act covers whatever their turnover, including health service providers, businesses that trade in personal information, Commonwealth contractors, credit reporting bodies, operators of residential tenancy databases, anti-money-laundering reporting entities, registered employee associations, and businesses accredited under the Consumer Data Right. None of those describes what we do: we publish picture books and sell them through other retailers, and we have never sold, rented or swapped anyone's details.
 
-So we are not currently required to follow the Australian Privacy Principles. **We follow them anyway**, because they are a sensible standard and because you should not have to check a turnover figure before deciding whether to send us a message. If that position ever changes, this page changes with it.
+So we are not currently required to follow the Australian Privacy Principles. We take your privacy seriously regardless, and we use those principles as a guide to handling information responsibly — you should not have to check a turnover figure before deciding whether to send us a message. If our position under the Act ever changes, this page changes with it.
 
 > CONFIRM: this section describes the OAIC's published test and where the business sits against it. It is not a legal opinion, and nobody qualified has reviewed it. If you would like certainty, an accountant or a solicitor can confirm it in a few minutes.
 

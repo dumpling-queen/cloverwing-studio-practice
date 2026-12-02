@@ -204,5 +204,10 @@
     "postal_address": null,
     "state": "Queensland",
     "contact_email": "cloverwing_studio@outlook.com"
+  },
+  "legal_updated": {
+    "privacy": "2 December 2026",
+    "terms": "2 December 2026",
+    "affiliate-disclosure": "2 December 2026"
   }
 }

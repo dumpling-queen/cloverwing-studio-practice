@@ -980,6 +980,11 @@ def build_legal():
                                ("affiliate-disclosure.md", "affiliate-disclosure",
                                 "Affiliate Disclosure")]:
         src = (LEGAL / fname).read_text(encoding="utf-8")
+        # Dates live in site.json, so updating one is a data edit rather than
+        # a hunt through the prose. A page with no date simply shows none.
+        when = (SITE.get("legal_updated") or {}).get(slug)
+        updated = (f'<p class="page-updated">Last updated {esc(when)}</p>'
+                   if when else "")
         draft = ('<p class="draftnote"><strong>Draft for your review.</strong> This page was '
                  'written for an Australian creative business that sends customers to external '
                  'retailers. It is not legal advice and nothing here claims compliance with any '
@@ -992,6 +997,7 @@ def build_legal():
     <p class="brandline">{esc(SITE['name'])}</p>
     <p class="tagline">{esc(TAGLINE)}</p>
     <h1 class="page-title">{esc(title)}</h1>
+    {updated}
   </div>
 </section>
 <section class="section section--tight">
