@@ -21,13 +21,13 @@ We do not ask for payment details, postal addresses or dates of birth. Purchases
 
 ## Who else handles your information
 
-- **Web3Forms** delivers contact form messages to our inbox. Your message passes through their service on the way to us. Their spam checking may process your IP address and email address.
+- **Web3Forms** delivers contact form messages to our inbox. Your message passes through their service on the way to us, and is checked for spam on their servers before it reaches us.
 - **GitHub Pages** hosts this website. Like most web hosts, it may record standard request information such as IP addresses for security and reliability purposes.
 - **Microsoft Outlook** is where our email is received and stored.
 
 Each of these is an independent provider with its own privacy terms.
 
-> CONFIRM: once the contact form is connected, we should confirm the current Web3Forms privacy terms and name their spam-checking providers precisely rather than in general terms.
+> CONFIRM: checked 2 December 2026 against Web3Forms' own published documents. Their Data Processing Agreement (v1.0, 13 July 2026) gives submission data a three-year time-to-live, and their documentation describes spam filtering carried out on their own servers rather than by a named outside service — so the earlier wording about third-party spam providers has been removed as unsupported. Their privacy page itself would not load when checked, so the full list of companies they pass data to is still unverified. Josh to read that page and confirm before publication.
 
 ## Why we hold it
 
@@ -35,7 +35,7 @@ To read your message and reply to it. That is all. We do not sell your informati
 
 ## How long we keep it
 
-Enquiries are kept for as long as they are useful for answering you and keeping a record of the conversation, then deleted. Web3Forms retains submissions for a limited period on its free plan.
+Enquiries are kept for as long as they are useful for answering you and keeping a record of the conversation, then deleted. Web3Forms deletes a submission from its own systems after three years, and on our plan shows it in their dashboard for thirty days.
 
 ## Your choices
 
