@@ -165,9 +165,9 @@
       "intro": "A little corner of the world dedicated to creativity, curiosity and the joy of beautiful things.",
       "meta": "Cloverwing Studio is a creative lifestyle brand celebrating imagination, curiosity and beautiful little things.",
       "paragraphs": [
-        "Cloverwing Studio is a little corner of the world dedicated to creativity, curiosity and the joy of beautiful things.",
+        "Cloverwing Studio is our little corner of the world dedicated to creativity, curiosity and the joy of beautiful things.",
         "From imaginative children's stories and playful learning resources to original art, photography and delightful discoveries, we celebrate the little things that make everyday life a little more extraordinary.",
-        "We believe beauty doesn't always serve a practical purpose, curiosity is worth nurturing at every age, and a little whimsy belongs in everyone's life."
+        "Beauty doesn't always have to serve a practical purpose, curiosity is worth nurturing at every age, and a little whimsy belongs in everyone's life."
       ],
       "emphasis_index": 2,
       "closing": "We're so glad you're here.",
@@ -198,7 +198,6 @@
   },
   "business": {
     "trading_name": "Cloverwing Studio",
-    "legal_name": "Rebecca Yuen Yee Woo",
     "structure": "Sole trader",
     "abn": "16 212 471 169",
     "postal_address": null,

@@ -82,7 +82,15 @@ def inline_md(s):
     s = esc(s)
     s = _re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = _re.sub(r"(?<![\w*])\*(?!\s)([^*]+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
-    s = _re.sub(r"\[(.+?)\]\((.+?)\)", lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', s)
+    def _link(m):
+        text, url = m.group(1), m.group(2)
+        # Same convention as every other outbound link on the site: open in a new
+        # tab and sever the window.opener handle. Internal links are left alone.
+        ext = (' rel="noopener" target="_blank"'
+               if url.startswith("http://") or url.startswith("https://") else "")
+        return f'<a href="{url}"{ext}>{text}</a>'
+
+    s = _re.sub(r"\[(.+?)\]\((.+?)\)", _link, s)
     return s
 
 

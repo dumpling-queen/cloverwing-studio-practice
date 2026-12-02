@@ -1,51 +1,39 @@
 # Terms of Use
 
-These terms apply to your use of this website. They are written in plain language and are not legal advice.
+Welcome to Cloverwing Studio. These terms explain how our website works and help us protect the creative work we share.
 
-## Who we are
+## About our website
 
-Cloverwing Studio is the trading name of **Rebecca Yuen Yee Woo**, a sole trader in Queensland, Australia. **ABN 16 212 471 169.** Contact: **cloverwing_studio@outlook.com**.
+Cloverwing Studio is a showcase of our books, learning resources, art, photography and delightful discoveries.
 
-## About this website
+Purchases are made through external retailers and sales platforms rather than directly on this website. Please refer to the relevant seller for pricing, availability, delivery, returns and refunds.
 
-This is a showcase and a catalogue. It displays our books, art, photography and the little things we like, and it points you to the places where those things can be bought.
+## Our creative work
 
-**No sale happens on this website.** There is no shopping cart, no checkout, no customer account and no payment processing here. When you choose to buy something, you leave this site for an external retailer, and your purchase is a contract between you and that retailer under their terms, not ours.
+The original artwork, photographs, books, written content and branding featured on Cloverwing Studio belong to us or are used with permission.
 
-## External retailers and links
+You are welcome to explore our website, share links and recommend our creations to others.
 
-We choose the retailers we link to, but we do not control them. Prices, availability, postage, delivery times, returns and refunds are all theirs to set and honour. Where a price appears on this website it is the price at the time we wrote it down, and it may be out of date — always check the retailer's own page before buying.
+Please respect our creative work by not copying, reproducing, republishing or selling our content without written permission, except where permitted by law.
 
-## Our content
+## Using our website
 
-The text, artwork, photography, book covers, illustrations and the Cloverwing Studio name and logo on this site belong to us, or are used with permission. You are welcome to look at them, share links to them, and quote a short passage with credit.
+We ask that visitors use our website respectfully and lawfully.
 
-Please do not copy, reproduce, republish or sell our artwork, photography, book content or logo without our written permission. Our books and artwork are how this small studio makes a living.
+While we take care to keep information accurate and up to date, product availability, prices and external links may change.
 
-## Using the site
+## Your consumer rights
 
-Please use the site as it is intended. Do not attempt to break it, overload it, scrape it wholesale, or use it to send unsolicited messages.
+Nothing in these terms limits or excludes any rights or remedies available under Australian Consumer Law or any other applicable law that cannot lawfully be excluded.
 
-## Accuracy and availability
+To the extent permitted by law, we are not responsible for losses arising from the use of external websites or purchases from independent retailers.
 
-We take care to keep the site accurate and working, but we cannot promise it will always be correct, complete or available. Content may change or be removed without notice.
+These terms are governed by the laws of Queensland, Australia, with non-exclusive jurisdiction.
 
-## Your rights under Australian Consumer Law
+## Contact us
 
-Nothing in these terms excludes, restricts or modifies any guarantee, right or remedy you have under the Australian Consumer Law or any other law that cannot lawfully be excluded.
+Cloverwing Studio is an Australian sole trader business based in Queensland.
 
-Subject to that, and to the extent the law allows, we are not liable for loss arising from your use of this website or from anything you buy through a retailer we have linked to.
+ABN: 16 212 471 169
 
-## Which law applies
-
-These terms are governed by the laws of **Queensland, Australia**. You and we submit to the non-exclusive jurisdiction of the courts of Queensland and the courts that hear appeals from them.
-
-"Non-exclusive" matters: it means this clause does not strip you of a right to bring a claim somewhere else where the law gives you one. Nothing here is intended to make it harder for you to enforce a consumer right.
-
-## Changes
-
-We may update these terms. The current version is always the one on this page.
-
-## Contact
-
-Email **cloverwing_studio@outlook.com**.
+For any questions, please reach out to **cloverwing_studio@outlook.com**.
