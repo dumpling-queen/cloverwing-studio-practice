@@ -197,10 +197,12 @@
     "subject_prefix": "Cloverwing Studio enquiry"
   },
   "business": {
-    "trading_name": null,
-    "legal_entity": null,
-    "abn": null,
+    "trading_name": "Cloverwing Studio",
+    "legal_name": "Rebecca Yuen Yee Woo",
+    "structure": "Sole trader",
+    "abn": "16 212 471 169",
     "postal_address": null,
-    "state": null
+    "state": "Queensland",
+    "contact_email": "cloverwing_studio@outlook.com"
   }
 }

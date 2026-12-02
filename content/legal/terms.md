@@ -2,7 +2,9 @@
 
 These terms apply to your use of this website. They are written in plain language and are not legal advice.
 
-> CONFIRM: the trading name, legal entity and ABN, and which Australian state or territory's laws should govern these terms. Queensland is the likely answer given the Sunshine Coast, but please confirm rather than let us assume.
+## Who we are
+
+Cloverwing Studio is the trading name of **Rebecca Yuen Yee Woo**, a sole trader in Queensland, Australia. **ABN 16 212 471 169.** Contact: **cloverwing_studio@outlook.com**.
 
 ## About this website
 
@@ -34,10 +36,16 @@ Nothing in these terms excludes, restricts or modifies any guarantee, right or r
 
 Subject to that, and to the extent the law allows, we are not liable for loss arising from your use of this website or from anything you buy through a retailer we have linked to.
 
+## Which law applies
+
+These terms are governed by the laws of **Queensland, Australia**. You and we submit to the non-exclusive jurisdiction of the courts of Queensland and the courts that hear appeals from them.
+
+"Non-exclusive" matters: it means this clause does not strip you of a right to bring a claim somewhere else where the law gives you one. Nothing here is intended to make it harder for you to enforce a consumer right.
+
 ## Changes
 
 We may update these terms. The current version is always the one on this page.
 
 ## Contact
 
-Email us at the address on our About page.
+Email **cloverwing_studio@outlook.com**.

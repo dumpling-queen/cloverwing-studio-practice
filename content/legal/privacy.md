@@ -2,9 +2,21 @@
 
 This policy explains what happens to your information when you use this website. It is written in plain language and is not legal advice.
 
-> CONFIRM: the trading name, legal entity (sole trader or company), ABN if you have one, and a contact address. These are left blank until you supply them.
+## Who we are
 
-> CONFIRM: whether the Privacy Act 1988 (Cth) applies to your business. It generally applies to organisations with an annual turnover above $3 million, and to some smaller businesses regardless of turnover. A small business may not be covered, but may still choose to follow the Australian Privacy Principles. This policy does not claim that the Act applies or that the site complies with it — please confirm your position, ideally with an adviser.
+Cloverwing Studio is the trading name of **Rebecca Yuen Yee Woo**, a sole trader in Queensland, Australia. **ABN 16 212 471 169.**
+
+You can reach us at **cloverwing_studio@outlook.com**. We are a home-based business and do not publish a street address; email reaches us directly and we answer it ourselves.
+
+## Where we stand under the Privacy Act
+
+The *Privacy Act 1988* (Cth) does not cover most small businesses. The Office of the Australian Information Commissioner, which administers the Act, puts the threshold at an annual turnover of **$3 million or less**, counting income from all sources in **any financial year since 2002**. Cloverwing Studio is below that threshold.
+
+The exemption is not automatic for everyone under it. The OAIC lists businesses that the Act covers whatever their turnover, including health service providers, businesses that trade in personal information, Commonwealth contractors, credit reporting bodies, operators of residential tenancy databases, anti-money-laundering reporting entities, registered employee associations, and businesses accredited under the Consumer Data Right. None of those describes what we do: we publish picture books and sell them through other retailers, and we have never sold, rented or swapped anyone's details.
+
+So we are not currently required to follow the Australian Privacy Principles. **We follow them anyway**, because they are a sensible standard and because you should not have to check a turnover figure before deciding whether to send us a message. If that position ever changes, this page changes with it.
+
+> CONFIRM: this section describes the OAIC's published test and where the business sits against it. It is not a legal opinion, and nobody qualified has reviewed it. If you would like certainty, an accountant or a solicitor can confirm it in a few minutes.
 
 ## What we collect
 
@@ -21,13 +33,18 @@ We do not ask for payment details, postal addresses or dates of birth. Purchases
 
 ## Who else handles your information
 
-- **Web3Forms** delivers contact form messages to our inbox. Your message passes through their service on the way to us, and is checked for spam on their servers before it reaches us.
-- **GitHub Pages** hosts this website. Like most web hosts, it may record standard request information such as IP addresses for security and reliability purposes.
-- **Microsoft Outlook** is where our email is received and stored.
+**Web3Forms** carries contact form messages from this website to our inbox. According to their privacy policy, dated 13 July 2026:
 
-Each of these is an independent provider with its own privacy terms.
+- Their spam checking may send **your IP address and your email address** to two outside services, **CleanTalk** and **Akismet** (run by Automattic), which exist to block spam, abuse and phishing.
+- They run on **Amazon Web Services** (hosting, storage, databases and email delivery), **Cloudflare** (content delivery, DNS and security) and **Hetzner** (application infrastructure).
+- They operate from **India**, and their providers may process data in several regions. So a message you send us is likely to travel outside Australia on its way to our inbox.
+- They keep a submission for at most **three years** and then delete it automatically. On our plan, thirty days of it is visible to us in their dashboard.
 
-> CONFIRM: checked 2 December 2026 against Web3Forms' own published documents. Their Data Processing Agreement (v1.0, 13 July 2026) gives submission data a three-year time-to-live, and their documentation describes spam filtering carried out on their own servers rather than by a named outside service — so the earlier wording about third-party spam providers has been removed as unsupported. Their privacy page itself would not load when checked, so the full list of companies they pass data to is still unverified. Josh to read that page and confirm before publication.
+**GitHub Pages** hosts this website. Like most web hosts, it may record standard request information such as IP addresses for security and reliability.
+
+**Microsoft Outlook** is where our email is received and stored.
+
+Each of these is an independent provider with its own privacy terms. We do not control what they do, and we have linked their policies here rather than summarising them for you: CleanTalk at cleantalk.org, Akismet at automattic.com/privacy, and Web3Forms at web3forms.com/privacy.
 
 ## Why we hold it
 
@@ -35,11 +52,11 @@ To read your message and reply to it. That is all. We do not sell your informati
 
 ## How long we keep it
 
-Enquiries are kept for as long as they are useful for answering you and keeping a record of the conversation, then deleted. Web3Forms deletes a submission from its own systems after three years, and on our plan shows it in their dashboard for thirty days.
+Enquiries are kept for as long as they are useful for answering you and keeping a record of the conversation, then deleted. Web3Forms deletes a submission from its own systems after three years at the latest.
 
 ## Your choices
 
-You can ask us what we hold about you, ask us to correct it, or ask us to delete it. Email us and we will act on it.
+You can ask us what we hold about you, ask us to correct it, or ask us to delete it. Email us and we will act on it. If you would rather not have your message pass through Web3Forms and its spam checks, email us directly instead of using the form.
 
 ## Children
 
@@ -55,4 +72,4 @@ If this policy changes, the updated version will appear on this page.
 
 ## Contact
 
-Email us at the address on our About page and we will respond.
+Email **cloverwing_studio@outlook.com** and we will respond.

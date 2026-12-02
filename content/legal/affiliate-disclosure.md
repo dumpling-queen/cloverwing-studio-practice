@@ -2,11 +2,13 @@
 
 We want to be straightforward about how this website works and how it is paid for.
 
+Cloverwing Studio is the trading name of **Rebecca Yuen Yee Woo**, a sole trader in Queensland, Australia. **ABN 16 212 471 169.**
+
 ## Current position
 
 **No affiliate programme is active at this time.** Nothing currently on this website earns us a commission.
 
-> CONFIRM: this page states plainly that no affiliate programme is in place. It must be updated the day any programme is approved — and only then. We have not assumed approval of Amazon Associates or any other programme.
+> CONFIRM: still true as at 2 December 2026 — the two Amazon buttons on the book pages are ordinary retail links with no tracking code. **This page must be updated the day any programme is approved, and not a day before.**
 
 ## What an affiliate link is
 
@@ -30,4 +32,4 @@ Our own books, art and photography are not affiliate products. When you buy thos
 
 ## Questions
 
-If anything here is unclear, email us at the address on our About page and we will explain.
+If anything here is unclear, email **cloverwing_studio@outlook.com** and we will explain.
